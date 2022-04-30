@@ -31,3 +31,5 @@ You can begin interacting with a client using the `interact` command. Example:
 
 You will notice that your prompt changed to something like this: `(username@hostname) nimc2 >`. This means you are currently interacting with a client and can send commands to it, for example:
 - `shell whoami`: run whoami on the client
+- `msgbox Title / Caption`: send a message box **(only windows supported!)**
+- `cmd `: send a message box **(only windows supported!)**
