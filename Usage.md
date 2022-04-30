@@ -32,7 +32,7 @@ You can begin interacting with a client using the `interact` command. Example:
 - `interact 0`: start an interaction with the client with ID 0
 
 You will notice that your prompt changed to something like this: `(username@hostname) nimc2 >`. This means you are currently interacting with a client and can send commands to it, for example:
-- `shell`: enter shell mode, all commands entered afterwards (except `back` which will exit shell mode) will be sent using `shell [input]`
+- `shell`: enter shell mode, all commands entered afterwards (except `back` which will exit shell mode) will be sent using `shell [command]`
 - `shell whoami`: run whoami on the client
 - `msgbox Title / Caption`: send a message box **(only windows supported!)**
-- `cmd `: send a message box **(only windows supported!)**
+- `cmd [command]`: run a command via cmd.exe **(only windows supported!)**
