@@ -5,3 +5,5 @@
 3. Cd into the repo: `cd nimc2`
 4. Add execute permission to server.sh file: `chmod +x ./server.sh`
 5. Execute nimc2 server by running `./server.sh`
+
+[Learn to use nimc2!](https://github.com/d4rckh/nimc2/wiki/Usage)
