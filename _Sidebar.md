@@ -1,3 +1,4 @@
+# [Home](https://github.com/d4rckh/nimc2/wiki)
 
 # Getting started
 
