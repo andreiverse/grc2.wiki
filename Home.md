@@ -1,4 +1,1 @@
-Welcome to the nimc2 wiki! 
-
-- [Installation](https://github.com/d4rckh/nimc2/wiki/Installation)
-- [FAQs](https://github.com/d4rckh/nimc2/wiki/FAQs)
+Welcome to the wiki! [Get started with nimc2 by installing it](https://github.com/d4rckh/nimc2/wiki/Installation)
