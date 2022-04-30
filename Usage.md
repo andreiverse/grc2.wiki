@@ -18,6 +18,8 @@ Generating an implant is also very easy and only takes one command: `generateimp
 - `generateimplant tcp:0 linux`: generate an implant for linux, connecting to the `tcp:0` listener
 - `generateimplant tcp:0 windows`: generate an implant for windows, connecting to the `tcp:0` listener
 
+Clients will try to auto-connect to your server every 5 seconds. This is not customizable yet.
+
 **Warning** You can't use `generateimplant (listener type) (platform)` if your listener is listening on IP `0.0.0.0`, you must specify and IP and port!
 
 ## Interacting with clients
