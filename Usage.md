@@ -19,3 +19,15 @@ Generating an implant is also very easy and only takes one command: `generateimp
 - `generateimplant tcp:0 windows`: generate an implant for windows, connecting to the `tcp:0` listener
 
 **Warning** You can't use `generateimplant (listener type) (platform)` if your listener is listening on IP `0.0.0.0`, you must specify and IP and port!
+
+## Interacting with clients
+
+When a client connects to your server, you will get a log informing you. You can view the clients connected to your server using 2 commands:
+- `clients` will show you all the clients that were and are connected currently. 
+- `clientlisteners` will show you all the listeners along the clients connected to each of them. This is useful to see how your clients are connected to your server
+
+You can begin interacting with a client using the `interact` command. Example:
+- `interact 0`: start an interaction with the client with ID 0
+
+You will notice that your prompt changed to something like this: `(username@hostname) nimc2 >`. This means you are currently interacting with a client and can send commands to it, for example:
+- `shell whoami`: run whoami on the client
