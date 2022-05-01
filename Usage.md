@@ -37,3 +37,7 @@ You will notice that your prompt changed to something like this: `(username@host
 - `download c:\users\andrei\desktop\flag`: download the c:\users\andrei\desktop\flag file (might not work with bigger files, be cautious!)
 - `msgbox Title / Caption`: send a message box **(only windows supported!)**
 - `cmd [command]`: run a command via cmd.exe **(only windows supported!)**
+
+## Getting more help
+
+You can use the `help` command to print all commands and `help [command name]` to get more info about a specific command
