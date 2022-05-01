@@ -4,7 +4,7 @@
 ## Creating a listener
 
 To create a listener use the `startlistener` command, only TCP listeners are currently supported. You can start a TCP listener using the following command: `startlistener tcp (ip) (port)`. Examples:
-- `startlistener tcp 127.0.0.1 1337`: start a TCP listener listening on a `127.0.0.1:1337`
+- `startlistener tcp 127.0.0.1 1337`: start a TCP listener listening on `127.0.0.1:1337`
 - `startlistener tcp 0.0.0.0 1337`: start a TCP listener listening on any address, port `1337`
 - `startlistener tcp 192.168.0.19 1337`: start a TCP listener listening on `192.168.0.19:1337`
 
@@ -20,7 +20,7 @@ Generating an implant is also very easy and only takes one command: `generateimp
 
 Clients will try to auto-connect to your server every 5 seconds. This is not customizable yet.
 
-**Warning** You can't use `generateimplant (listener type) (platform)` if your listener is listening on IP `0.0.0.0`, you must specify and IP and port!
+**Warning** You can't use `generateimplant (listener type) (platform)` if your listener is listening on IP `0.0.0.0`, you must specify an IP and port in that case!
 
 ## Interacting with clients
 
