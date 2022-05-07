@@ -20,13 +20,11 @@ Generating an implant is also very easy and only takes one command: `generateimp
 
 Clients will try to auto-connect to your server every 5 seconds. This is not customizable yet.
 
-**Warning** You can't use `generateimplant (listener type) (platform)` if your listener is listening on IP `0.0.0.0`, you must specify an IP and port in that case!
-
 ## Interacting with clients
 
 When a client connects to your server, you will get a log informing you. You can view the clients connected to your server using 2 commands:
 - `clients` will show you all the clients that were and are connected currently. 
-- `clientlisteners` will show you all the listeners along the clients connected to each of them. This is useful to see how your clients are connected to your server
+- `listeners --clients` will show you all the listeners along the clients connected to each of them. This is useful to see how your clients are connected to your server
 
 You can begin interacting with a client using the `interact` command. Example:
 - `interact 0`: start an interaction with the client with ID 0
@@ -34,7 +32,7 @@ You can begin interacting with a client using the `interact` command. Example:
 You will notice that your prompt changed to something like this: `(username@hostname) nimc2 >`. This means you are currently interacting with a client and can send commands to it, for example:
 - `shell`: enter shell mode, all commands entered afterwards (except `back` which will exit shell mode) will be sent using `shell [command]`
 - `shell whoami`: run whoami on the client
-- `download c:\users\andrei\desktop\flag`: download the c:\users\andrei\desktop\flag file (might not work with bigger files, be cautious!)
+- `download c:\users\andrei\desktop\flag`: download the c:\users\andrei\desktop\flag file, make sure to put the file path between quotes if it includes spaces!
 - `msgbox Title / Caption`: send a message box **(only windows supported!)**
 - `cmd [command]`: run a command via cmd.exe **(only windows supported!)**
 
