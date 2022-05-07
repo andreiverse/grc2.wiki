@@ -10,3 +10,7 @@ Examples:
 - `startlistener tcp --ip:127.0.0.1 --port:1337`: start a TCP listener listening on `127.0.0.1:1337`
 - `startlistener tcp -i:0.0.0.0 -p:1337`: start a TCP listener listening on any address, port `1337`
 - `startlistener tcp -i:192.168.0.19 -p:1337`: start a TCP listener listening on `192.168.0.19:1337`
+
+### Managing listeners
+
+You can view existing listeners using the `listeners` or `clientlisteners` commands.
