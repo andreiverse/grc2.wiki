@@ -12,3 +12,5 @@ Examples:
 - `generateimplant -l:tcp -i:127.0.0.1 -p:1337 -P:linux`: generate an implant for linux, connecting to `127.0.0.1:1337`
 - `generateimplant -l:tcp:0 -P:linux`: generate an implant for linux, connecting to the `tcp:0` listener
 - `generateimplant -l:tcp:0 -P:windows`: generate an implant for windows, connecting to the `tcp:0` listener
+
+![image](https://user-images.githubusercontent.com/35298550/167257534-03b10616-2702-49c7-883e-25fd4bc967e4.png)
