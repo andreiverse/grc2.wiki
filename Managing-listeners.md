@@ -14,3 +14,5 @@ Examples:
 ### Managing listeners
 
 You can view existing listeners using the `listeners`, you can supply `-c`/`--clients` to this command to view the clients connected to the listeners too.
+
+![image](https://user-images.githubusercontent.com/35298550/167257593-da0a5402-4b91-40d2-8a81-70b0ebdcb0ff.png)
