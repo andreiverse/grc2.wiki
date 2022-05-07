@@ -31,10 +31,10 @@ You can begin interacting with a client using the `interact` command. Example:
 
 You will notice that your prompt changed to something like this: `(username@hostname) nimc2 >`. This means you are currently interacting with a client and can send commands to it, for example:
 - `shell`: enter shell mode, all commands entered afterwards (except `back` which will exit shell mode) will be sent using `shell [command]`
-- `shell whoami`: run whoami on the client
-- `download c:\users\andrei\desktop\flag`: download the c:\users\andrei\desktop\flag file, make sure to put the file path between quotes if it includes spaces!
-- `msgbox Title / Caption`: send a message box **(only windows supported!)**
-- `cmd [command]`: run a command via cmd.exe **(only windows supported!)**
+- `shell "whoami"`: run whoami on the client
+- `download "c:\users\andrei\desktop\flag"`: download the c:\users\andrei\desktop\flag file
+- `msgbox "[title]" "[caption]"`: send a message box **(only windows supported!)**
+- `cmd "[command]"`: run a command via cmd.exe **(only windows supported!)**
 
 ## Getting more help
 
