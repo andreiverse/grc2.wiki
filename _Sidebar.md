@@ -9,3 +9,5 @@
 # Guides
 
 - [Managing listeners](https://github.com/d4rckh/nimc2/wiki/Managing-listeners)
+- [Creating implants](https://github.com/d4rckh/nimc2/wiki/Managing-listeners)
+- [Interacting and managing with clients](https://github.com/d4rckh/nimc2/wiki/Interacting-and-managing-with-clients)
