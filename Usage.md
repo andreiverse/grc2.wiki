@@ -3,10 +3,10 @@
 
 ## Creating a listener
 
-To create a listener use the `startlistener` command, only TCP listeners are currently supported. You can start a TCP listener using the following command: `startlistener tcp (ip) (port)`. Examples:
-- `startlistener tcp 127.0.0.1 1337`: start a TCP listener listening on `127.0.0.1:1337`
-- `startlistener tcp 0.0.0.0 1337`: start a TCP listener listening on any address, port `1337`
-- `startlistener tcp 192.168.0.19 1337`: start a TCP listener listening on `192.168.0.19:1337`
+To create a listener use the `startlistener` command, only TCP listeners are currently supported. You can start a TCP listener using the following command: `startlistener tcp --ip:(ip) --port:(port)`. Examples:
+- `startlistener tcp --ip:127.0.0.1 --port:1337`: start a TCP listener listening on `127.0.0.1:1337`
+- `startlistener tcp -i:0.0.0.0 -p:1337`: start a TCP listener listening on any address, port `1337`
+- `startlistener tcp -i:192.168.0.19 -p:1337`: start a TCP listener listening on `192.168.0.19:1337`
 
 Once you created your listener, you can view it using the `listeners` command.
 
