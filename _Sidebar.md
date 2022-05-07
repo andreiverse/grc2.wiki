@@ -8,4 +8,4 @@
 
 # Guides
 
-- [Creating listeners](https://github.com/d4rckh/nimc2/wiki/Creating-listeners)
+- [Managing listeners](https://github.com/d4rckh/nimc2/wiki/Managing-listeners)
