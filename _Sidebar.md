@@ -3,7 +3,7 @@
 # Getting started
 
 - [Installation](https://github.com/d4rckh/nimc2/wiki/Installation)
-- [NimC2 Crash Course](https://github.com/d4rckh/nimc2/wiki/Usage)
+- [Nimc2 crash course](https://github.com/d4rckh/nimc2/wiki/Usage)
 - [FAQs](https://github.com/d4rckh/nimc2/wiki/FAQs)
 
 # Guides
