@@ -13,10 +13,10 @@ Once you created your listener, you can view it using the `listeners` command.
 ## Generating an implant
 
 Generating an implant is also very easy and only takes one command: `generateimplant (listener type) (ip) (port) (platform)` or `generateimplant (listener type) (platform)`. The listener identifier is composed of 2 parts: the listener type and the listener id (e.g. tcp:0, tcp:1). Examples:
-- `generateimplant tcp 127.0.0.1 1337 windows`: generate an implant for windows, connecting to `127.0.0.1:1337`
-- `generateimplant tcp 127.0.0.1 1337 linux`: generate an implant for linux, connecting to `127.0.0.1:1337`
-- `generateimplant tcp:0 linux`: generate an implant for linux, connecting to the `tcp:0` listener
-- `generateimplant tcp:0 windows`: generate an implant for windows, connecting to the `tcp:0` listener
+- `generateimplant -l:tcp -i:127.0.0.1 -p:1337 -P:windows`: generate an implant for windows, connecting to `127.0.0.1:1337`
+- `generateimplant -l:tcp -i:127.0.0.1 -p:1337 -P:linux`: generate an implant for linux, connecting to `127.0.0.1:1337`
+- `generateimplant -l:tcp:0 -P:linux`: generate an implant for linux, connecting to the `tcp:0` listener
+- `generateimplant -l:tcp:0 -P:windows`: generate an implant for windows, connecting to the `tcp:0` listener
 
 Clients will try to auto-connect to your server every 5 seconds. This is not customizable yet.
 
