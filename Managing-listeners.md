@@ -13,4 +13,4 @@ Examples:
 
 ### Managing listeners
 
-You can view existing listeners using the `listeners` or `clientlisteners` commands.
+You can view existing listeners using the `listeners`, you can supply `-c`/`--clients` to this command to view the clients connected to the listeners too.
