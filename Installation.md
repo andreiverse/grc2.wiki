@@ -1,6 +1,6 @@
 ## Installing on Linux
 
-1. Install git, nim and the mingw toolchain: `apt install git nim mingw-w64`
+1. Install git, nim and the mingw toolchain (for windows implant compilation): `apt install git nim mingw-w64`
 2. Clone the repo: `git clone https://github.com/d4rckh/nimc2`
 3. Cd into the repo: `cd nimc2`
 4. Install all the required packages: `nimble install`
