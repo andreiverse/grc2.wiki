@@ -16,4 +16,7 @@ When you are interacting with a client, you unlock few commands. These commands 
 - `shell "[command]"`: this run a command on a target computer. If no `command` is supplied, you get put in a `shell mode` where all of your commands from that point on will be ran as a shell command. To exit `shell mode`, use the `back` command.
 - `cmd "[command]"`: run a command by spawning cmd.exe
 - `download "[path]"`: download a file and print it's contents
+- `upload "[local path]" "[remote path]"`: download a file and print it's contents
 - `msgbox "[title]" "[caption]"`: spawn a message box on Windows
+- `tokeninfo`: see your token groups and integrity
+- `processes`/`ps`: view the processes on the target
