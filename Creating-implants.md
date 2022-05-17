@@ -6,6 +6,7 @@ Implant creation is done via the `generateimplant` (aliased `gi`) command. And i
 - `--port`/`-p`: the port to connect to
 - `--platform`/`-P` (default: windows): the platform to compile on, this can be `windows` or `linux`
 - `--showwindow`/`-s` (default: no): if the cmd.exe window of the implant should be hidden or not. This will basically set the app type to GUI
+- `--autoconnect`/`-t` (default: 5000): time to wait before connecting back to the server after disconnecting
 
 Examples:
 - `generateimplant -l:tcp -i:127.0.0.1 -p:1337 -P:windows`: generate an implant for windows, connecting to `127.0.0.1:1337`
