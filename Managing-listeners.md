@@ -7,9 +7,9 @@ A TCP listener can be started using the following command: `startlistener tcp (l
 - `--port`/`-p` (required): Supply the port to listen on. This can be any integer from 0 to 65535.
 
 Examples:
-- `startlistener tcp tcp_main --ip:127.0.0.1 --port:1337`: start a TCP listener listening on `127.0.0.1:1337` called tcp_maine
-- `startlistener tcp tcp_main -i:0.0.0.0 -p:1337`: start a TCP listener listening on any address, port `1337` called tcp_maine
-- `startlistener tcp tcp_main -i:192.168.0.19 -p:1337`: start a TCP listener listening on `192.168.0.19:1337` called tcp_maine
+- `startlistener tcp tcp_main --ip:127.0.0.1 --port:1337`: start a TCP listener listening on `127.0.0.1:1337` called tcp_main
+- `startlistener tcp tcp_main -i:0.0.0.0 -p:1337`: start a TCP listener listening on any address, port `1337` called tcp_main
+- `startlistener tcp tcp_main -i:192.168.0.19 -p:1337`: start a TCP listener listening on `192.168.0.19:1337` called tcp_main
 
 ### Managing listeners
 
