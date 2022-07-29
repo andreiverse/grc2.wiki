@@ -1,4 +1,4 @@
-To create a listener in NimC2 you use the `startlistener` (aliased `sl`) command. Only TCP listeners are currently supported. 
+To create a listener in NimC2 you use the `startlistener` (aliased `sl`) command.
 
 ### TCP Listeners
 
@@ -11,9 +11,11 @@ Examples:
 - `startlistener tcp tcp_main -i:0.0.0.0 -p:1337`: start a TCP listener listening on any address, port `1337` called tcp_main
 - `startlistener tcp tcp_main -i:192.168.0.19 -p:1337`: start a TCP listener listening on `192.168.0.19:1337` called tcp_main
 
+HTTP listeners are now also supported
+
 ### Managing listeners
 
-You can view existing listeners using the `listeners`, you can supply `-c`/`--clients` to this command to view the clients connected to the listeners too.
+You can view existing listeners using the `listeners`
 
 ![image](https://user-images.githubusercontent.com/35298550/179472025-08893ff9-1356-4f89-a5e0-0344dd9b066e.png)
 
